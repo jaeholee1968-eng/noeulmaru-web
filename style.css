@@ -206,3 +206,4 @@ section.alt .card.card-curation,.card.card-curation{border-top:4px solid #8b5cf6
 .card-curation p,.card-curation li{color:#d9d4f7}
 .card-curation .process li{background:rgba(139,92,246,.22);color:#ddd6fe;border:1px solid rgba(167,139,250,.35)}
 .card-curation .process li:not(:last-child)::after{color:#a78bfa}
+.card-quote{margin:12px 0 14px;padding:12px 14px;border-left:3px solid #a78bfa;background:rgba(139,92,246,.14);border-radius:0 8px 8px 0;font-size:.92rem;line-height:1.6;color:#f3f0ff}
