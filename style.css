@@ -202,7 +202,7 @@ section.alt .process li{background:var(--white)}
   66%{border-top-color:#16a34a}
 }
 section.alt .card.card-consulting,.card.card-consulting{border-top:4px solid #16a34a;background:#e2f2e8;border-color:#b8dcc6;animation:ragBg 9s ease-in-out infinite,ragTop 9s ease-in-out infinite}
-.card-consulting .num{color:#1f3b5c}
+.card-consulting .num{color:#f7d89c}
 .card-consulting .en-name{color:#355373}
 section.alt .card.card-consulting .process li,.card-consulting .process li{background:rgba(255,255,255,.72);color:#15324e;border-color:rgba(21,50,78,.18)}
 section.alt .card.card-consulting .process li::before,.card-consulting .process li::before{background:#1f3b5c;color:#fff}
