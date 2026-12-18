@@ -32,9 +32,10 @@ nav a{color:var(--navy);font-weight:600;font-size:16px}
 .hero{background:linear-gradient(100deg,rgba(12,20,38,.92) 0%,rgba(18,36,62,.76) 48%,rgba(18,58,82,.32) 100%),url('/assets/hero-rafting.jpg') right center/cover no-repeat;color:#fff;padding:88px 0 80px;position:relative;overflow:hidden}
 .hero::after{content:"";position:absolute;right:-120px;bottom:-190px;width:460px;height:460px;border-radius:50%;background:radial-gradient(circle,rgba(232,179,106,.55),rgba(232,179,106,0) 68%)}
 .hero .eyebrow{color:#e8c98f;letter-spacing:.24em;font-size:13px;font-weight:700;text-transform:uppercase;margin:0 0 18px}
-@keyframes heroShimmer{0%{background-position:120% 50%}100%{background-position:-120% 50%}}
-.hero h1{font-family:'Pretendard',-apple-system,BlinkMacSystemFont,sans-serif;font-weight:300;font-size:clamp(32px,4.5vw,50px);line-height:1.32;margin:0 0 22px;letter-spacing:-.03em;max-width:700px;word-break:keep-all;position:relative;z-index:1;background:linear-gradient(105deg,rgba(255,255,255,.96) 0%,rgba(232,201,143,.92) 32%,rgba(255,255,255,.42) 52%,rgba(255,255,255,.94) 80%);background-size:240% 100%;-webkit-background-clip:text;background-clip:text;color:transparent;animation:heroShimmer 8s ease-in-out infinite}
-.hero p.lead{font-size:clamp(16px,2vw,19px);color:rgba(226,236,243,.84);max-width:600px;margin:0 0 34px;line-height:1.78;font-weight:300;letter-spacing:-.01em;word-break:keep-all;position:relative;z-index:1}
+@keyframes heroShimmer{0%{background-position:130% 50%}100%{background-position:-130% 50%}}
+@keyframes heroBreath{0%,100%{opacity:.92}50%{opacity:.52}}
+.hero h1{font-family:'Pretendard',-apple-system,BlinkMacSystemFont,sans-serif;font-weight:300;font-size:clamp(32px,4.5vw,50px);line-height:1.32;margin:0 0 22px;letter-spacing:-.03em;max-width:700px;word-break:keep-all;position:relative;z-index:1;background:linear-gradient(105deg,#ffffff 0%,#f5d799 30%,rgba(255,255,255,.22) 50%,#ffffff 72%);background-size:240% 100%;-webkit-background-clip:text;background-clip:text;color:transparent;animation:heroShimmer 5.5s ease-in-out infinite}
+.hero p.lead{font-size:clamp(16px,2vw,19px);color:rgba(226,236,243,.92);max-width:600px;margin:0 0 34px;line-height:1.78;font-weight:300;letter-spacing:-.01em;word-break:keep-all;position:relative;z-index:1;animation:heroBreath 5.5s ease-in-out infinite}
 .btns{display:flex;gap:14px;flex-wrap:wrap;position:relative;z-index:1}
 .btn{display:inline-block;padding:13px 26px;border-radius:999px;font-weight:700;font-size:16px}
 .btn:hover{text-decoration:none}
@@ -180,14 +181,15 @@ section.alt .process li{background:var(--white)}
 }
 
 /* Dynamic service card visuals & themes */
+.grid4{align-items:start}
 .card{overflow:hidden;padding:0;display:flex;flex-direction:column}
-.card-media{width:100%;height:250px;object-fit:cover;display:block;border-bottom:1px solid rgba(0,0,0,.06)}
+.card-media{width:100%;height:240px;object-fit:cover;display:block;border-bottom:1px solid rgba(0,0,0,.06)}
 .card-guardian .card-media{object-position:center 32%}
 .card-diary .card-media{object-position:center 45%}
-.card-body{padding:24px 26px 26px;flex:1;display:flex;flex-direction:column}
-.card-body .process{margin-top:auto;padding-top:14px}
+.card-body{padding:22px 24px 24px;display:flex;flex-direction:column}
+.card-body .process{margin-top:16px;padding-top:14px}
 
-section.alt .card.card-consulting,.card.card-consulting{border-top:4px solid #c9923e;background:linear-gradient(180deg,#f5f8ff 0%,#ffffff 45%)}
+section.alt .card.card-consulting,.card.card-consulting{border-top:4px solid #c9923e;background:linear-gradient(180deg,#edf2fa 0%,#f7f9fd 100%);border-color:#d6e0ef}
 .card-consulting .num{color:#9a6b22}
 
 section.alt .card.card-guardian,.card.card-guardian{border-top:4px solid #10b981;background:linear-gradient(180deg,#0e1b24 0%,#152834 100%);color:#e8f3f0;border-color:#1e3a47}
@@ -195,19 +197,22 @@ section.alt .card.card-guardian,.card.card-guardian{border-top:4px solid #10b981
 .card-guardian .num{color:#34d399}
 .card-guardian .en-name{color:#86c5b5}
 .card-guardian p,.card-guardian li{color:#cfe2dd}
-.card-guardian .process li{background:rgba(16,185,129,.16);color:#6ee7b7;border:1px solid rgba(52,211,153,.3)}
-.card-guardian .process li:not(:last-child)::after{color:#34d399}
+.card-guardian .process{border-top-color:rgba(255,255,255,.14)}
+section.alt .card.card-guardian .process li,.card-guardian .process li{background:rgba(16,185,129,.18);color:#a7f3d0;border:1px solid rgba(52,211,153,.35)}
+section.alt .card.card-guardian .process li::before,.card-guardian .process li::before{background:#10b981;color:#06281e}
 
-section.alt .card.card-diary,.card.card-diary{border-top:4px solid #e07a5f;background:linear-gradient(180deg,#fff3e8 0%,#fffaf5 100%);border-color:#f1d7c4}
+section.alt .card.card-diary,.card.card-diary{border-top:4px solid #e07a5f;background:linear-gradient(180deg,#ffefe2 0%,#fff7f0 100%);border-color:#f0d2bc}
 .card-diary .num{color:#c85a3d}
 .card-diary .en-name{color:#9c604c}
-.card-diary .process li{background:#fde6d8;color:#9a3f26}
+section.alt .card.card-diary .process li,.card-diary .process li{background:#fde2d0;color:#8a361f;border-color:#f2c6aa}
+section.alt .card.card-diary .process li::before,.card-diary .process li::before{background:#d96b4d;color:#fff}
 
 section.alt .card.card-curation,.card.card-curation{border-top:4px solid #8b5cf6;background:linear-gradient(180deg,#181534 0%,#241f4b 100%);color:#efecff;border-color:#342e69}
 .card-curation h3{color:#ffffff}
 .card-curation .num{color:#c4b5fd}
 .card-curation .en-name{color:#a5b4fc}
 .card-curation p,.card-curation li{color:#d9d4f7}
-.card-curation .process li{background:rgba(139,92,246,.22);color:#ddd6fe;border:1px solid rgba(167,139,250,.35)}
-.card-curation .process li:not(:last-child)::after{color:#a78bfa}
+.card-curation .process{border-top-color:rgba(255,255,255,.14)}
+section.alt .card.card-curation .process li,.card-curation .process li{background:rgba(139,92,246,.24);color:#ede9fe;border:1px solid rgba(167,139,250,.4)}
+section.alt .card.card-curation .process li::before,.card-curation .process li::before{background:#7c3aed;color:#fff}
 .card-quote{margin:12px 0 14px;padding:12px 14px;border-left:3px solid #a78bfa;background:rgba(139,92,246,.14);border-radius:0 8px 8px 0;font-size:.92rem;line-height:1.6;color:#f3f0ff}
