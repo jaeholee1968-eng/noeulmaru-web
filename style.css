@@ -51,7 +51,6 @@ h3{color:var(--navy);margin:0 0 10px;font-size:21px}
 .lead2{color:var(--muted);max-width:820px;margin:0 0 40px;font-size:18px}
 .grid2{display:grid;grid-template-columns:1fr 1fr;gap:44px;align-items:start}
 .grid3{display:grid;grid-template-columns:repeat(3,1fr);gap:24px}
-.grid4{display:grid;grid-template-columns:repeat(2,1fr);gap:24px}
 .card{background:var(--white);border:1px solid var(--line);border-radius:var(--radius);padding:32px 28px;box-shadow:var(--shadow)}
 section.alt .card{background:var(--ivory)}
 .card .num{display:inline-flex;align-items:center;justify-content:center;width:46px;height:46px;border-radius:14px;background:linear-gradient(135deg,var(--navy),var(--teal));color:#fff;font-weight:800;font-size:18px;margin-bottom:20px}
@@ -114,7 +113,7 @@ footer a{color:#e8eef3;font-weight:600}
 .footer-bottom{border-top:1px solid rgba(255,255,255,.18);padding-top:22px;display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;color:#93a9ba;font-size:14px}
 
 @media(max-width:900px){
-  .grid3,.grid4{grid-template-columns:1fr}
+  .grid3{grid-template-columns:1fr}
   .grid2,.contact-box,.footer-grid{grid-template-columns:1fr}
   section{padding:56px 0}
   .hero{padding:64px 0 60px}
@@ -122,4 +121,55 @@ footer a{color:#e8eef3;font-weight:600}
   .contact-box{padding:34px 26px}
   nav{gap:16px}
   .facts b{flex-basis:118px}
+}
+
+/* Benchmark playbook: CTA repetition, process, proof, inquiry branching */
+nav .nav-cta{background:var(--navy);color:#fff;padding:9px 18px;border-radius:999px}
+nav .nav-cta:hover{background:var(--teal);text-decoration:none}
+.process{list-style:none;display:flex;flex-wrap:wrap;gap:6px;margin:20px 0 0;padding:16px 0 0;border-top:1px solid var(--line);counter-reset:step}
+.process li{counter-increment:step;display:inline-flex;align-items:center;gap:6px;background:var(--ivory-2);border:1px solid var(--line);border-radius:999px;padding:4px 12px 4px 5px;font-size:14px;font-weight:700;color:var(--navy);margin:0}
+.process li::before{content:counter(step,decimal-leading-zero);background:var(--teal);color:#fff;border-radius:999px;padding:1px 8px;font-size:12px}
+section.alt .process li{background:var(--white)}
+.proof-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:18px;margin-bottom:28px}
+.proof{background:var(--white);border:1px solid var(--line);border-top:4px solid var(--gold);border-radius:var(--radius);padding:24px 20px;box-shadow:var(--shadow)}
+.proof strong{display:block;font-size:26px;color:var(--navy);letter-spacing:-.02em;margin-bottom:6px}
+.proof span{color:var(--muted);font-size:15px;line-height:1.55;display:block}
+.cta-band{display:flex;align-items:center;justify-content:space-between;gap:20px;flex-wrap:wrap;background:linear-gradient(135deg,var(--navy),var(--teal));color:#fff;border-radius:20px;padding:28px 34px}
+.cta-band p{margin:0;font-size:18px}
+.inquiry-grid{display:grid;grid-template-columns:1fr;gap:10px;margin-top:22px}
+.inquiry{display:block;background:rgba(255,255,255,.10);border:1.5px solid rgba(255,255,255,.45);border-radius:14px;padding:14px 18px;color:#fff}
+.inquiry:hover{background:rgba(255,255,255,.20);text-decoration:none}
+.inquiry strong{display:block;font-size:17px}
+.inquiry span{font-size:14px;color:#cfe0ea}
+.sticky-cta{display:none}
+
+@media(max-width:900px){
+  .proof-grid{grid-template-columns:1fr 1fr}
+  /* Mobile: target 5-7 screens - compact rhythm */
+  body{font-size:16px}
+  .hero{padding:44px 0 40px}
+  .hero h1{font-size:31px;margin-bottom:14px}
+  .hero p.lead{margin-bottom:22px}
+  .hero-meta{gap:18px;margin-top:30px;padding-top:18px}
+  section{padding:42px 0}
+  .lead2{margin-bottom:26px;font-size:16px}
+  .card{padding:24px 20px}
+  .ceo{padding:24px 20px}
+  .ceo blockquote{font-size:18px}
+  .grid2,.grid3{gap:18px}
+  .proof{padding:18px 16px}
+  .proof strong{font-size:22px}
+  .cta-band{padding:22px}
+  .contact-box{padding:28px 20px;gap:22px}
+  .facts li{padding:10px 0}
+  footer{padding:40px 0 96px}
+  .sticky-cta{display:block;position:fixed;left:16px;right:16px;bottom:14px;z-index:60;text-align:center;background:var(--gold);color:var(--navy);font-weight:800;font-size:17px;padding:15px;border-radius:999px;box-shadow:0 12px 30px rgba(15,42,68,.35)}
+  .sticky-cta:hover{text-decoration:none}
+}
+@media(max-width:560px){
+  nav{gap:12px}
+  nav a{font-size:15px}
+  .header-in{min-height:0}
+  .proof-grid{grid-template-columns:1fr 1fr;gap:12px}
+  .hero-meta div{flex:1 1 40%}
 }
