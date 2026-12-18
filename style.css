@@ -191,7 +191,7 @@ section.alt .process li{background:var(--white)}
 .card-body ul{margin:8px 0 16px}
 .card-body .process{margin-top:auto;padding-top:16px}
 
-section.alt .card.card-consulting,.card.card-consulting{border-top:4px solid #c9923e;background:linear-gradient(180deg,#edf2fa 0%,#f7f9fd 100%);border-color:#d6e0ef}
+section.alt .card.card-consulting,.card.card-consulting{border-top:4px solid #c9923e;background:linear-gradient(180deg,#dce6f5 0%,#eaf0fa 100%);border-color:#becde4}
 .card-consulting .num{color:#9a6b22}
 
 section.alt .card.card-guardian,.card.card-guardian{border-top:4px solid #10b981;background:linear-gradient(180deg,#0e1b24 0%,#152834 100%);color:#e8f3f0;border-color:#1e3a47}
